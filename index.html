@@ -8,6 +8,7 @@
 <meta property="og:title" content="Sri Krishna Polytechnic College, Arakkonam">
 <meta property="og:description" content="Est. 1995 · AICTE Approved · DOTE Chennai · 9 Diploma Courses · Admissions Open">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://www.srikrishnapolytechnic.com/assets/img/academics/campus.jpg">
 <meta property="og:url" content="https://sri-krishna-polytechnic-college.onrender.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2312325b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='%23c9a227' text-anchor='middle' font-weight='bold'%3ESK%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
@@ -203,6 +204,72 @@ footer.site p{font-size:14.5px}
 .qj-results{display:none;width:100%}
 .qj-results a{display:block;padding:11px 14px;border:1px solid var(--line);border-radius:8px;margin-top:8px;text-decoration:none;font-weight:600;background:var(--bg)}
 @media(max-width:680px){.gallery{grid-template-columns:repeat(2,1fr)}.modal{padding:24px 20px;margin:12px auto}}
+
+/* ===== V4 real images + 3D motion ===== */
+img{max-width:100%}
+.brand-logo{width:66px;height:52px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px;flex:0 0 auto}
+header.site{transition:box-shadow .3s}
+header.site.shrunk{box-shadow:0 8px 26px rgba(18,50,91,.16)}
+header.site.shrunk .header-in{padding-top:7px;padding-bottom:7px}
+.header-in{transition:padding .3s}
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:-6% 0;z-index:-2;background:linear-gradient(160deg,#0e2a4e,#1d4e86)}
+.hero-bg img{width:100%;height:100%;object-fit:cover;animation:kenburns 26s ease-in-out infinite alternate;will-change:transform}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(9,32,60,.93) 0%,rgba(14,42,78,.86) 52%,rgba(18,50,91,.55) 100%)}
+@keyframes kenburns{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2.5%)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.hero-card{transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease;animation:floaty 7s ease-in-out infinite}
+.hero-card.tilting{animation:none}
+[data-tilt]{transform-style:preserve-3d;will-change:transform}
+.photo-strip{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px;margin:6px 0 34px;perspective:1100px}
+.photo-card{position:relative;border-radius:14px;overflow:hidden;min-height:250px;box-shadow:0 16px 38px rgba(18,50,91,.18);background:linear-gradient(150deg,var(--blue),#1d4e86);transition:transform .45s ease,box-shadow .45s ease}
+.photo-card:hover{transform:translateY(-6px) rotateX(2.5deg) rotateY(-2.5deg);box-shadow:0 26px 52px rgba(18,50,91,.28)}
+.photo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.photo-card:hover img{transform:scale(1.07)}
+.photo-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 15px;color:#fff;font-weight:800;font-family:var(--serif);font-size:17px;background:linear-gradient(transparent,rgba(8,28,52,.88))}
+.photo-card figcaption span{display:block;font-family:var(--sans);font-weight:600;font-size:13px;opacity:.9}
+.card-photo{margin:-26px -26px 18px;height:168px;overflow:hidden;border-radius:10px 10px 0 0;background:linear-gradient(150deg,var(--blue),var(--gold));position:relative}
+.card-photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;display:block}
+.course-card,.fac-card{transition:transform .4s ease,box-shadow .4s ease}
+.course-card:hover,.fac-card:hover{transform:translateY(-7px);box-shadow:0 24px 46px rgba(18,50,91,.20)}
+.course-card:hover .card-photo img,.fac-card:hover .card-photo img{transform:scale(1.09)}
+.fac-icon-img{width:30px;height:30px;object-fit:contain}
+.mini-photo{margin:-26px -26px 18px;height:150px;overflow:hidden;border-radius:10px 10px 0 0;background:linear-gradient(150deg,var(--blue),#1d4e86)}
+.mini-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease}
+.card:hover .mini-photo img{transform:scale(1.07)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px;perspective:1200px}
+.g-item{position:relative;border:none;padding:0;border-radius:13px;overflow:hidden;min-height:185px;cursor:pointer;background:linear-gradient(150deg,var(--blue),var(--gold));box-shadow:var(--shadow);transition:transform .45s ease,box-shadow .45s ease;text-align:left;font-family:var(--sans)}
+.g-item:nth-child(1){grid-column:span 2;min-height:240px}
+.g-item:hover,.g-item:focus-visible{transform:translateY(-6px) rotateX(3deg);box-shadow:0 24px 48px rgba(18,50,91,.30)}
+.g-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.g-item:hover img{transform:scale(1.09)}
+.g-item span{position:absolute;left:0;right:0;bottom:0;padding:32px 15px 13px;color:#fff;font-weight:800;font-size:15px;background:linear-gradient(transparent,rgba(8,28,52,.9))}
+.g-item span small{display:block;font-weight:600;font-size:12.5px;opacity:.9}
+.lightbox{display:none;position:fixed;inset:0;z-index:120;background:rgba(6,18,34,.94);padding:20px;align-items:center;justify-content:center;flex-direction:column}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(1060px,96vw);max-height:78vh;object-fit:contain;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.55);animation:lbIn .35s ease}
+@keyframes lbIn{from{opacity:0;transform:scale(.94) rotateX(4deg)}to{opacity:1;transform:none}}
+.lb-cap{color:#fff;font-weight:700;margin-top:16px;text-align:center}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:2px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);color:#fff;font-size:26px;cursor:pointer}
+.lb-prev{left:16px}.lb-next{right:16px}
+.lb-close{position:absolute;top:16px;right:16px;width:50px;height:50px;border-radius:50%;border:2px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);color:#fff;font-size:22px;cursor:pointer}
+.img-fallback{background:linear-gradient(150deg,var(--blue),#1d4e86 60%,var(--gold))!important}
+.img-fallback img{display:none!important}
+.modal-photo{margin:-8px 0 18px;height:230px;border-radius:12px;overflow:hidden;background:linear-gradient(150deg,var(--blue),var(--gold))}
+.modal-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.placement-photo{border-radius:14px;overflow:hidden;box-shadow:0 18px 42px rgba(18,50,91,.20);margin-bottom:20px;background:linear-gradient(150deg,var(--blue),var(--gold))}
+.placement-photo img{width:100%;height:250px;object-fit:cover;display:block;transition:transform .8s ease}
+.placement-photo:hover img{transform:scale(1.05)}
+.fact-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.fact{background:linear-gradient(160deg,#fff,var(--goldsoft));border:1px solid #e8d9a8;border-top:5px solid var(--gold);border-radius:12px;padding:22px;box-shadow:var(--shadow);transition:transform .4s ease,box-shadow .4s ease}
+.fact:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(18,50,91,.18)}
+.fact h3{font-size:17.5px;margin-bottom:6px}.fact p{color:var(--muted);font-size:14.5px}
+.footer-logo{width:190px;max-width:80%;background:#fff;border-radius:10px;padding:8px;margin-bottom:16px;display:block}
+.reveal{transform:translateY(22px) rotateX(2deg)}
+@media(max-width:1020px){.gallery-grid{grid-template-columns:repeat(3,1fr)}.fact-strip{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.photo-strip{grid-template-columns:1fr}.photo-card{min-height:215px}.gallery-grid{grid-template-columns:repeat(2,1fr)}.g-item:nth-child(1){grid-column:span 2}.fact-strip{grid-template-columns:1fr}.brand-logo{width:52px;height:44px}.lb-btn{width:44px;height:44px}.lb-prev{left:8px}.lb-next{right:8px}}
+@media(prefers-reduced-motion:reduce){.hero-bg img,.hero-card,.lightbox img{animation:none!important}.photo-card:hover,.g-item:hover,.course-card:hover,.fac-card:hover,.fact:hover{transform:none}.card-photo img,.mini-photo img,.g-item img,.photo-card img,.placement-photo img{transition:none}}
+@media print{.hero-bg,.hero-shade,.gallery-grid,.lightbox{display:none!important}}
 </style>
 </head>
 <body>
@@ -222,7 +289,7 @@ footer.site p{font-size:14.5px}
 <header class="site">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="Sri Krishna Polytechnic College home">
-      <span class="crest" aria-hidden="true">SK</span>
+      <img class="brand-logo" src="https://www.srikrishnapolytechnic.com/assets/img/logo.png" alt="Sri Krishna Polytechnic College official logo" width="66" height="52" decoding="async" onerror="this.outerHTML='<span class=&quot;crest&quot; aria-hidden=&quot;true&quot;>SK</span>'">
       <span><b>Sri Krishna Polytechnic College</b><span>ARAKKONAM · EST. 1995</span></span>
     </a>
     <nav class="main" aria-label="Main navigation">
@@ -240,6 +307,8 @@ footer.site p{font-size:14.5px}
 </header>
 
 <section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><img id="heroImg" src="https://www.srikrishnapolytechnic.com/assets/img/academics/campus.jpg" alt="" fetchpriority="high" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap">
     <div>
       <span class="kicker">Admissions Open · First Year &amp; Lateral Entry</span>
@@ -250,7 +319,7 @@ footer.site p{font-size:14.5px}
         <a class="btn btn-white" href="#courses">Explore Courses</a>
       </div>
     </div>
-    <aside class="hero-card" aria-label="Admissions at a glance">
+    <aside class="hero-card" data-tilt aria-label="Admissions at a glance">
       <h3>Admissions at a Glance</h3>
       <p class="sub">Everything a parent or student needs first.</p>
       <ul>
@@ -268,9 +337,9 @@ footer.site p{font-size:14.5px}
 
 <div class="trust">
   <div class="wrap">
-    <div class="t"><b>1995</b><span>Established</span></div>
-    <div class="t"><b>9</b><span>Diploma Courses</span></div>
-    <div class="t"><b>570</b><span>First-Year Intake*</span></div>
+    <div class="t"><b data-count="1995">1995</b><span>Established</span></div>
+    <div class="t"><b data-count="9">9</b><span>Diploma Courses</span></div>
+    <div class="t"><b data-count="570">570</b><span>First-Year Intake*</span></div>
     <div class="t"><b>AICTE · DOTE</b><span>Approved · Tied up with StartupTN</span></div>
   </div>
   <p class="trust-note">*First-year intake as stated on the college's official website.</p>
@@ -289,20 +358,27 @@ footer.site p{font-size:14.5px}
       <h2>Three decades of technical education in Arakkonam</h2>
       <p>Established in 1995 and sponsored by the Rural Welfare Trust, Arakkonam, the college is approved by AICTE, New Delhi and functions under the Directorate of Technical Education (DOTE), Chennai. The Trust's experience in Industrial Training Institute (ITI) education shapes a simple promise: strong theory, taught through hands-on training.</p>
     </div>
+
+    <div class="photo-strip">
+      <figure class="photo-card reveal" data-tilt><img src="https://www.srikrishnapolytechnic.com/assets/img/about.jpg" alt="Sri Krishna Polytechnic College campus building, Arakkonam" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><figcaption>Our Campus<span>Tiruttani Road, Arakkonam</span></figcaption></figure>
+      <figure class="photo-card reveal" data-tilt><img src="https://www.srikrishnapolytechnic.com/assets/img/about/1.jpg" alt="Students and campus life at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><figcaption>Campus Life<span>Learning beyond the classroom</span></figcaption></figure>
+      <figure class="photo-card reveal" data-tilt><img src="https://www.srikrishnapolytechnic.com/assets/img/vision.jpg" alt="Vision of Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><figcaption>Talent · Technique · Target<span>The college motto</span></figcaption></figure>
+    </div>
     <div class="grid g3">
       <article class="card reveal">
+        <div class="mini-photo"><img src="https://www.srikrishnapolytechnic.com/assets/img/about/vision.jpg" alt="Vision — Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"></div>
         <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div>
         <h3>Our Vision</h3>
         <p>To emerge as a premier institution in technical education, renowned for excellence in teaching, learning and research — producing skilled professionals who contribute to the nation's socio-economic development.</p>
       </article>
       <article class="card reveal">
         <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h13v13H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h13"/></svg></div>
-        <h3>Our Mission</h3>
+        <div class="mini-photo"><img src="https://www.srikrishnapolytechnic.com/assets/img/about/mission.jpg" alt="Mission — practical technical education at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"></div><h3>Our Mission</h3>
         <p>High-quality technical education that is accessible, affordable and aligned with industry and societal needs — fostering innovation, creativity and entrepreneurship through collaboration with industry, academia and government.</p>
       </article>
       <article class="card reveal">
         <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.4 12 21 12 21z"/></svg></div>
-        <h3>Core Values</h3>
+        <div class="mini-photo"><img src="https://www.srikrishnapolytechnic.com/assets/img/about/values.jpg" alt="Core values of Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"></div><h3>Core Values</h3>
         <p>Excellence in teaching and research · Innovation &amp; entrepreneurship · Collaboration &amp; partnership · Inclusivity &amp; diversity · Social responsibility &amp; accountability.</p>
       </article>
     </div>
@@ -475,6 +551,12 @@ footer.site p{font-size:14.5px}
       <p>Well-ventilated classrooms, advanced laboratories, seminar halls and digital learning spaces — designed for practical, hands-on engineering education.</p>
     </div>
     <div class="grid g4" id="facilityGrid"></div>
+    <div class="fact-strip">
+      <article class="fact reveal"><h3>🏠 Hostel Facility</h3><p>Separate hostel facility for men and women students, as stated by the college.</p></article>
+      <article class="fact reveal"><h3>🎓 Pudhumai Penn Thittam</h3><p>Female students from government schools can receive ₹1,000 per month under the Pudhumai Penn scheme. Confirm eligibility with the office.</p></article>
+      <article class="fact reveal"><h3>📜 Short-Term Certification</h3><p>Short-term certification options to add job-ready skills alongside your diploma.</p></article>
+      <article class="fact reveal"><h3>🕒 Part-Time Learning</h3><p>Part-time learning options for students who need flexibility. Ask the office for current batches.</p></article>
+    </div>
   </div>
 </section>
 
@@ -487,6 +569,7 @@ footer.site p{font-size:14.5px}
         <p style="color:var(--muted);margin-bottom:16px">The Training &amp; Placement Cell provides 100% placement assistance for eligible students — through on-campus recruitment drives, job fairs, internships, industry visits and expert guest lectures. Students receive customised training in resume building, soft skills and interview preparation, with opportunities for higher studies and careers in India and abroad.</p>
         <p style="color:var(--muted)">The college is also <b style="color:var(--ink)">tied up with StartupTN</b>, supporting students who want to explore innovation and entrepreneurship.</p>
       </div>
+      <div class="reveal"><figure class="placement-photo" data-tilt><img src="https://www.srikrishnapolytechnic.com/assets/img/why.jpg" alt="Why choose Sri Krishna Polytechnic College for placements" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"></figure></div>
       <div class="card reveal">
         <h3>Industry Tie-Ups &amp; Recruiting Companies</h3>
         <p>Companies named by the college across manufacturing, automobile, IT, electronics and construction:</p>
@@ -514,11 +597,19 @@ footer.site p{font-size:14.5px}
       <article class="card reveal"><p class="eyebrow">Placement</p><h3>Campus Interview</h3><p>A campus interview was conducted for final-year students as part of the college's placement activities.</p></article>
     </div>
     
-    <div class="gallery">
-      <a class="tile" style="background:linear-gradient(150deg,#12325b,#1d4e86)" href="https://www.facebook.com/srikrishnapolytechnic.arakkonam" target="_blank" rel="noopener"><b>Graduation Day</b><span>Class of 2026 · Official photos ↗</span></a>
-      <a class="tile" style="background:linear-gradient(150deg,#7a5c08,#c9a227)" href="#facilities"><b>Laboratories</b><span>Hands-on practical training</span></a>
-      <a class="tile" style="background:linear-gradient(150deg,#14532d,#1e7a4c)" href="#placement"><b>Placement Drives</b><span>Campus interviews &amp; job fairs</span></a>
-      <a class="tile" style="background:linear-gradient(150deg,#4a2a6b,#7b4fa6)" href="#courses"><b>Student Projects</b><span>Industry-reviewed project work</span></a>
+    <div class="gallery-grid" id="galleryGrid">
+      <button type="button" class="g-item" data-gallery="0" aria-label="View photo: College Campus"><img src="https://www.srikrishnapolytechnic.com/assets/img/academics/campus.jpg" alt="College Campus at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>College Campus<small>Sri Krishna Polytechnic College, Arakkonam</small></span></button>
+      <button type="button" class="g-item" data-gallery="1" aria-label="View photo: Campus Building"><img src="https://www.srikrishnapolytechnic.com/assets/img/about.jpg" alt="Campus Building at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Campus Building<small>Tiruttani Road campus</small></span></button>
+      <button type="button" class="g-item" data-gallery="2" aria-label="View photo: Mechanical Engineering"><img src="https://www.srikrishnapolytechnic.com/assets/img/mech.jpg" alt="Mechanical Engineering at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Mechanical Engineering<small>Workshop and machinery training</small></span></button>
+      <button type="button" class="g-item" data-gallery="3" aria-label="View photo: Mechanical Lab"><img src="https://www.srikrishnapolytechnic.com/assets/img/facilities/13.jpg" alt="Mechanical Lab at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Mechanical Lab<small>Hands-on machine practice</small></span></button>
+      <button type="button" class="g-item" data-gallery="4" aria-label="View photo: Civil Engineering Lab"><img src="https://www.srikrishnapolytechnic.com/assets/img/facilities/12.jpg" alt="Civil Engineering Lab at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Civil Engineering Lab<small>Material testing and surveying</small></span></button>
+      <button type="button" class="g-item" data-gallery="5" aria-label="View photo: EEE Laboratory"><img src="https://www.srikrishnapolytechnic.com/assets/img/facilities/11.jpg" alt="EEE Laboratory at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>EEE Laboratory<small>Circuits and power systems</small></span></button>
+      <button type="button" class="g-item" data-gallery="6" aria-label="View photo: Physics Laboratory"><img src="https://www.srikrishnapolytechnic.com/assets/img/facilities/14.jpg" alt="Physics Laboratory at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Physics Laboratory<small>Experimental physics</small></span></button>
+      <button type="button" class="g-item" data-gallery="7" aria-label="View photo: Chemistry Laboratory"><img src="https://www.srikrishnapolytechnic.com/assets/img/facilities/15.jpg" alt="Chemistry Laboratory at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Chemistry Laboratory<small>Materials and reactions</small></span></button>
+      <button type="button" class="g-item" data-gallery="8" aria-label="View photo: Central Library"><img src="https://www.srikrishnapolytechnic.com/assets/img/facilities/3.jpg" alt="Central Library at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Central Library<small>Books, journals and e-resources</small></span></button>
+      <button type="button" class="g-item" data-gallery="9" aria-label="View photo: College Transport"><img src="https://www.srikrishnapolytechnic.com/assets/img/facilities/7.jpg" alt="College Transport at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>College Transport<small>Bus facility for students</small></span></button>
+      <button type="button" class="g-item" data-gallery="10" aria-label="View photo: AI & Machine Learning"><img src="https://www.srikrishnapolytechnic.com/assets/img/ai.jpg" alt="AI & Machine Learning at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>AI & Machine Learning<small>Future technology learning</small></span></button>
+      <button type="button" class="g-item" data-gallery="11" aria-label="View photo: Civil Engineering"><img src="https://www.srikrishnapolytechnic.com/assets/img/civil.jpg" alt="Civil Engineering at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('img-fallback');this.remove()"><span>Civil Engineering<small>Construction technology</small></span></button>
     </div>
 <p style="margin-top:22px"><a class="small-link" href="https://www.facebook.com/srikrishnapolytechnic.arakkonam" target="_blank" rel="noopener">See more on the official Facebook page →</a></p>
   </div>
@@ -627,6 +718,7 @@ footer.site p{font-size:14.5px}
   <div class="wrap">
     <div class="footer-grid">
       <div>
+        <img class="footer-logo" src="https://www.srikrishnapolytechnic.com/assets/img/logo1.png" alt="Sri Krishna Polytechnic College logo" loading="lazy" decoding="async" onerror="this.remove()">
         <h4>Sri Krishna Polytechnic College</h4>
         <p>Talent · Technique · Target<br>Tiruttani Road, Arakkonam — 631003, Tamil Nadu.<br>Established 1995 · Sponsored by Rural Welfare Trust, Arakkonam.<br>AICTE Approved · DOTE, Chennai · Tied up with StartupTN.</p>
       </div>
@@ -662,13 +754,20 @@ footer.site p{font-size:14.5px}
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© Sri Krishna Polytechnic College, Arakkonam. Information sourced from the college's official website.</span>
+      <span>© Sri Krishna Polytechnic College, Arakkonam. Information sourced from the college's official website. Campus images: official college website srikrishnapolytechnic.com.</span>
       <span class="credit">Developer by THULASI DOSS</span>
     </div>
   </div>
 </footer>
 
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Campus photo viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close photo viewer">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <img id="lbImg" src="" alt="" decoding="async" onerror="if(this.src)this.alt='Photo could not be loaded from the official website'">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">›</button>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
 <div class="modal-back" id="courseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal">
     <button class="modal-close" id="modalClose" aria-label="Close course details">×</button>
@@ -682,29 +781,29 @@ footer.site p{font-size:14.5px}
 
 <script>
 var COURSES=[
- {code:"MECH",name:"Diploma in Mechanical Engineering",group:"core",interests:["machines"],desc:"Modern industry trends including automation, robotics, 3D modelling and CAD/CAM technologies.",focus:["Automation","Robotics","CAD/CAM"],careers:"Production, maintenance, design support and manufacturing roles."},
- {code:"EEE",name:"Diploma in Electrical & Electronics Engineering",group:"core",interests:["electrical"],desc:"Fundamentals of electricity and electronics, power generation, transmission and automation systems.",focus:["Power Systems","Automation","Electrical Machines"],careers:"Power utilities, electrical maintenance and automation industries."},
- {code:"ECE",name:"Diploma in Electronics & Communication Engineering",group:"core",interests:["electrical","ai"],desc:"Strong foundation in electronic circuits, communication systems, signal processing and embedded technologies.",focus:["Circuits","Communication","Embedded Systems"],careers:"Telecom, electronics manufacturing and embedded systems roles."},
- {code:"COMP",name:"Diploma in Computer Engineering",group:"computing",interests:["computers"],desc:"Software programming, database management, networking and system design.",focus:["Programming","Databases","Networking"],careers:"Software support, IT services, networking and system administration."},
- {code:"IT",name:"Diploma in Information Technology",group:"computing",interests:["computers"],desc:"Computer programming, networking, web development, database management and cloud technologies.",focus:["Web Development","Cloud","Databases"],careers:"Web and software development, IT support and cloud services."},
- {code:"CIVIL",name:"Diploma in Civil Engineering",group:"core",interests:["construction"],desc:"Construction technology, surveying, structural analysis and material testing.",focus:["Construction","Surveying","Structures"],careers:"Construction sites, infrastructure projects and structural firms."},
- {code:"AGRI",name:"Diploma in Agricultural Engineering",group:"core",interests:["agriculture","machines"],desc:"Technical knowledge and practical skills in agricultural machinery, soil and water conservation.",focus:["Farm Machinery","Soil & Water","Irrigation"],careers:"Agricultural machinery, irrigation and rural development sectors."},
- {code:"BIO",name:"Diploma in Biomedical Engineering",group:"core",interests:["medical","electrical"],desc:"Industry-focused curriculum with cutting-edge laboratories and experienced faculty for medical technology.",focus:["Medical Devices","Hospital Equipment","Instrumentation"],careers:"Hospitals, medical device companies and healthcare technology."},
- {code:"AI & ML",name:"Diploma in Artificial Intelligence (AI) & Machine Learning",group:"computing",interests:["ai","computers"],desc:"Foundational computer science with advanced AI and machine learning techniques.",focus:["Artificial Intelligence","Machine Learning","Data Skills"],careers:"AI support, data operations and intelligent automation roles."}
+ {code:"MECH",img:"https://www.srikrishnapolytechnic.com/assets/img/mech.jpg",name:"Diploma in Mechanical Engineering",group:"core",interests:["machines"],desc:"Modern industry trends including automation, robotics, 3D modelling and CAD/CAM technologies.",focus:["Automation","Robotics","CAD/CAM"],careers:"Production, maintenance, design support and manufacturing roles."},
+ {code:"EEE",img:"https://www.srikrishnapolytechnic.com/assets/img/eee.jpg",name:"Diploma in Electrical & Electronics Engineering",group:"core",interests:["electrical"],desc:"Fundamentals of electricity and electronics, power generation, transmission and automation systems.",focus:["Power Systems","Automation","Electrical Machines"],careers:"Power utilities, electrical maintenance and automation industries."},
+ {code:"ECE",img:"https://www.srikrishnapolytechnic.com/assets/img/ece.jpg",name:"Diploma in Electronics & Communication Engineering",group:"core",interests:["electrical","ai"],desc:"Strong foundation in electronic circuits, communication systems, signal processing and embedded technologies.",focus:["Circuits","Communication","Embedded Systems"],careers:"Telecom, electronics manufacturing and embedded systems roles."},
+ {code:"COMP",img:"https://www.srikrishnapolytechnic.com/assets/img/cs.jpg",name:"Diploma in Computer Engineering",group:"computing",interests:["computers"],desc:"Software programming, database management, networking and system design.",focus:["Programming","Databases","Networking"],careers:"Software support, IT services, networking and system administration."},
+ {code:"IT",img:"https://www.srikrishnapolytechnic.com/assets/img/it.jpg",name:"Diploma in Information Technology",group:"computing",interests:["computers"],desc:"Computer programming, networking, web development, database management and cloud technologies.",focus:["Web Development","Cloud","Databases"],careers:"Web and software development, IT support and cloud services."},
+ {code:"CIVIL",img:"https://www.srikrishnapolytechnic.com/assets/img/civil.jpg",name:"Diploma in Civil Engineering",group:"core",interests:["construction"],desc:"Construction technology, surveying, structural analysis and material testing.",focus:["Construction","Surveying","Structures"],careers:"Construction sites, infrastructure projects and structural firms."},
+ {code:"AGRI",img:"https://www.srikrishnapolytechnic.com/assets/img/agri.jpg",name:"Diploma in Agricultural Engineering",group:"core",interests:["agriculture","machines"],desc:"Technical knowledge and practical skills in agricultural machinery, soil and water conservation.",focus:["Farm Machinery","Soil & Water","Irrigation"],careers:"Agricultural machinery, irrigation and rural development sectors."},
+ {code:"BIO",img:"https://www.srikrishnapolytechnic.com/assets/img/bio.jpg",name:"Diploma in Biomedical Engineering",group:"core",interests:["medical","electrical"],desc:"Industry-focused curriculum with cutting-edge laboratories and experienced faculty for medical technology.",focus:["Medical Devices","Hospital Equipment","Instrumentation"],careers:"Hospitals, medical device companies and healthcare technology."},
+ {code:"AI & ML",img:"https://www.srikrishnapolytechnic.com/assets/img/ai.jpg",name:"Diploma in Artificial Intelligence (AI) & Machine Learning",group:"computing",interests:["ai","computers"],desc:"Foundational computer science with advanced AI and machine learning techniques.",focus:["Artificial Intelligence","Machine Learning","Data Skills"],careers:"AI support, data operations and intelligent automation roles."}
 ];
 var FACILITIES=[
- ["Laboratories","Hands-on training across engineering and technology disciplines."],
- ["Library","Engineering textbooks, journals, e-books and digital research resources."],
- ["Computer Lab","High-speed computers, updated software and internet for coding and projects."],
- ["Mechanical Lab","Machinery, precision tools and automation for design and prototyping."],
- ["Civil Lab","Construction technology, structural analysis, material testing and surveying."],
- ["EEE Lab","Electrical circuits, power systems, microcontrollers and electronic devices."],
- ["Physics & Chemistry Labs","Modern instruments and safe experimental setups for strong fundamentals."],
- ["Transport","Bus services to all major areas for students and faculty."],
- ["Sports","Holistic development through sports and physical education."],
- ["Training & Placement Cell","Career counselling, placement training and recruitment drives."],
- ["Seminar Halls","Spaces for guest lectures, workshops and student presentations."],
- ["Digital Learning","Smart, interactive teaching with modern digital tools."]
+ ["Laboratories","Hands-on training across engineering and technology disciplines.","https://www.srikrishnapolytechnic.com/assets/img/facilities/13.jpg","photo"],
+ ["Library","Engineering textbooks, journals, e-books and digital research resources.","https://www.srikrishnapolytechnic.com/assets/img/facilities/3.jpg","photo"],
+ ["Computer Lab","High-speed computers, updated software and internet for coding and projects.","https://www.srikrishnapolytechnic.com/assets/img/cs.jpg","photo"],
+ ["Mechanical Lab","Machinery, precision tools and automation for design and prototyping.","https://www.srikrishnapolytechnic.com/assets/img/facilities/13.jpg","photo"],
+ ["Civil Lab","Construction technology, structural analysis, material testing and surveying.","https://www.srikrishnapolytechnic.com/assets/img/facilities/12.jpg","photo"],
+ ["EEE Lab","Electrical circuits, power systems, microcontrollers and electronic devices.","https://www.srikrishnapolytechnic.com/assets/img/facilities/11.jpg","photo"],
+ ["Physics & Chemistry Labs","Modern instruments and safe experimental setups for strong fundamentals.","https://www.srikrishnapolytechnic.com/assets/img/facilities/14.jpg","photo"],
+ ["Transport","Bus services to all major areas for students and faculty.","https://www.srikrishnapolytechnic.com/assets/img/facilities/7.jpg","photo"],
+ ["Sports","Holistic development through sports and physical education.","https://www.srikrishnapolytechnic.com/assets/img/sports.png","icon"],
+ ["Training & Placement Cell","Career counselling, placement training and recruitment drives.","https://www.srikrishnapolytechnic.com/assets/img/placement.png","icon"],
+ ["Seminar Halls","Spaces for guest lectures, workshops and student presentations.","https://www.srikrishnapolytechnic.com/assets/img/about/why.png","photo"],
+ ["Digital Learning","Smart, interactive teaching with modern digital tools.","https://www.srikrishnapolytechnic.com/assets/img/it.jpg","photo"]
 ];
 var FAQS=[
  ["Can I join after completing 10th standard?","Yes. Diploma programmes at the college are designed for students who have completed their 10th standard. First Year admission is open across all nine branches."],
@@ -714,6 +813,8 @@ var FAQS=[
  ["Is bus facility available?","Yes. The college provides bus services to all major areas for students and faculty, for safe and punctual travel."],
  ["What placement support will I get?","The Training & Placement Cell provides 100% placement assistance for eligible students — on-campus drives, job fairs, internships, industry visits, and training in resume building, soft skills and interviews."],
  ["How do I apply or ask about fees?","Call 04177-236600 / 73396 72600, email admissions@srikrishnapolytechnic.com, or use the enquiry form on this page. The admissions office will share current fee and seat details."],
+ ["Is hostel facility available?","Yes. The college states separate hostel facility for men and women students. Ask the admissions office for current availability and charges."],
+ ["What is the Pudhumai Penn benefit?","Female students who studied in government schools can receive ₹1,000 per month under the Pudhumai Penn Thittam. The admissions office will confirm eligibility and the application process."],
  ["Where is the college located?","Tiruttani Road, Arakkonam — 631003, Tamil Nadu. Tap “Get Directions” in the Contact section for Google Maps navigation."]
 ];
 var DOCUMENTS=[
@@ -741,7 +842,7 @@ $all(".tool-tab").forEach(function(tab){tab.addEventListener("click",function(){
 });});
 /* Course cards + search/filter */
 function courseCard(c){
-  return '<article class="card course-card reveal in"><p class="code">'+c.code+'</p><h3>'+c.name+'</h3><p>'+c.desc+'</p>'+
+  return '<article class="card course-card reveal in" data-tilt><div class="card-photo"><img src="'+c.img+'" alt="'+c.name+' at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add(\'img-fallback\');this.remove()"></div><p class="code">'+c.code+'</p><h3>'+c.name+'</h3><p>'+c.desc+'</p>'+
   '<div class="meta"><span>3 Years</span><span>Full-Time Diploma</span></div>'+
   '<p class="careers"><b>Focus:</b> '+c.focus.join(" · ")+'<br><b>Career paths:</b> '+c.careers+'</p>'+
   '<div class="spacer"></div><div class="card-actions"><button class="link-btn" type="button" data-detail="'+c.code+'">View Details</button>'+
@@ -856,7 +957,10 @@ $("#resetChecklist").addEventListener("click",function(){checkState=[];try{local
 $("#printChecklist").addEventListener("click",function(){window.print();});
 /* Facilities */
 $("#facilityGrid").innerHTML=FACILITIES.map(function(f){
-  return '<article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3>'+f[0]+'</h3><p>'+f[1]+'</p></article>';
+  var media=f[3]==="icon"
+    ? '<div class="icon"><img class="fac-icon-img" src="'+f[2]+'" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>'
+    : '<div class="card-photo"><img src="'+f[2]+'" alt="'+f[0]+' at Sri Krishna Polytechnic College" loading="lazy" decoding="async" onerror="this.parentElement.classList.add(\'img-fallback\');this.remove()"></div>';
+  return '<article class="card fac-card reveal" data-tilt>'+media+'<h3>'+f[0]+'</h3><p>'+f[1]+'</p></article>';
 }).join("");
 /* FAQ */
 $("#faqList").innerHTML=FAQS.map(function(f){
@@ -908,7 +1012,7 @@ var DETAIL={
 };
 function openCourseDetail(code){
   var c=COURSES.filter(function(x){return x.code===code})[0],d=DETAIL[code];
-  $("#modalBody").innerHTML='<p class="eyebrow">'+c.code+' · 3-Year Diploma</p><h3 id="modalTitle">'+c.name+'</h3><p style="color:var(--muted)">'+c.desc+'</p>'+
+  $("#modalBody").innerHTML='<div class="modal-photo"><img src="'+c.img+'" alt="'+c.name+' at Sri Krishna Polytechnic College" decoding="async" onerror="this.parentElement.classList.add(\'img-fallback\');this.remove()"></div><p class="eyebrow">'+c.code+' · 3-Year Diploma</p><h3 id="modalTitle">'+c.name+'</h3><p style="color:var(--muted)">'+c.desc+'</p>'+
    '<h4>Curriculum Highlights</h4><ul>'+d.curriculum.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul>'+
    '<h4>Career Roles</h4><ul>'+d.roles.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul>'+
    '<h4>Higher Studies Pathway</h4><p style="color:var(--muted)">'+d.higher+'</p>'+
@@ -946,7 +1050,79 @@ $("#siteSearch").addEventListener("input",function(){
   $all("#qjResults a").forEach(function(a){a.addEventListener("click",function(){box.style.display="none";$("#siteSearch").value="";});});
 });
 
+
+/* V4: 3D tilt, parallax, counters, header shrink, lightbox */
+var reducedMotion=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function bindTilt(scope){
+  if(reducedMotion)return;
+  (scope||document).querySelectorAll("[data-tilt]").forEach(function(el){
+    if(el.dataset.tiltBound)return;el.dataset.tiltBound="1";
+    el.addEventListener("pointermove",function(e){
+      if(e.pointerType==="touch")return;
+      var r=el.getBoundingClientRect();
+      var x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      el.classList.add("tilting");
+      el.style.transform="perspective(900px) rotateX("+(-y*7).toFixed(2)+"deg) rotateY("+(x*7).toFixed(2)+"deg) translateY(-4px)";
+    });
+    el.addEventListener("pointerleave",function(){el.classList.remove("tilting");el.style.transform="";});
+  });
+}
+bindTilt(document);
+var _renderCoursesOrig=renderCourses;
+renderCourses=function(){_renderCoursesOrig();bindTilt($("#courseGrid"));};
 renderCourses();
+(function(){
+  var header=document.querySelector("header.site"),heroImg=$("#heroImg"),ticking=false;
+  function onScroll(){
+    header.classList.toggle("shrunk",window.scrollY>40);
+    if(heroImg&&!reducedMotion&&window.scrollY<900){
+      heroImg.style.translate="0 "+(window.scrollY*0.18)+"px";
+    }
+    ticking=false;
+  }
+  window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+  onScroll();
+})();
+(function(){
+  var counters=$all("[data-count]");if(!counters.length)return;
+  function animate(el){
+    var target=parseInt(el.dataset.count,10),start=null;
+    if(reducedMotion){el.textContent=target;return}
+    function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/1300,1);
+      el.textContent=Math.round(target*(1-Math.pow(1-p,3)));
+      if(p<1)requestAnimationFrame(step);else el.textContent=target;}
+    requestAnimationFrame(step);
+  }
+  if("IntersectionObserver" in window){
+    var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){animate(e.target);cio.unobserve(e.target);}})},{threshold:.4});
+    counters.forEach(function(c){cio.observe(c)});
+  }else counters.forEach(animate);
+})();
+var GALLERY=Array.prototype.slice.call(document.querySelectorAll("[data-gallery]")).map(function(btn){
+  var img=btn.querySelector("img"),cap=btn.querySelector("span");
+  return {src:img?img.src:"",alt:img?img.alt:"",cap:cap?cap.textContent.trim():""};
+}).filter(function(g){return g.src});
+var lbIndex=0;
+function showLightbox(i){
+  if(!GALLERY.length)return;
+  lbIndex=(i+GALLERY.length)%GALLERY.length;
+  var g=GALLERY[lbIndex],img=$("#lbImg");
+  img.src=g.src;img.alt=g.alt;$("#lbCap").textContent=g.cap+"  ·  "+(lbIndex+1)+" / "+GALLERY.length;
+  $("#lightbox").classList.add("open");$("#lbClose").focus();
+}
+function closeLightbox(){$("#lightbox").classList.remove("open");$("#lbImg").src="";}
+$all("[data-gallery]").forEach(function(btn){btn.addEventListener("click",function(){showLightbox(parseInt(btn.dataset.gallery,10));});});
+$("#lbClose").addEventListener("click",closeLightbox);
+$("#lbPrev").addEventListener("click",function(){showLightbox(lbIndex-1);});
+$("#lbNext").addEventListener("click",function(){showLightbox(lbIndex+1);});
+$("#lightbox").addEventListener("click",function(e){if(e.target===this)closeLightbox();});
+document.addEventListener("keydown",function(e){
+  if(!$("#lightbox").classList.contains("open"))return;
+  if(e.key==="Escape")closeLightbox();
+  if(e.key==="ArrowLeft")showLightbox(lbIndex-1);
+  if(e.key==="ArrowRight")showLightbox(lbIndex+1);
+});
+
 /* Reveal on scroll */
 if("IntersectionObserver" in window){
   var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}})},{threshold:.08});
