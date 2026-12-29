@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sri-krishna-polytechnic-college.onrender.com/sitemap.xml
